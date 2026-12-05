@@ -1,0 +1,18 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "metadata": {},
+  "components": [
+    {
+      "type": "library",
+      "name": "PyYAML",
+      "version": "5.3.1",
+      "purl": "pkg:pypi/pyyaml@5.3.1"
+    },
+    {
+      "type": "library",
+      "name": "reqeusts",
+      "version": "2.31.0"
+    }
+  ]
+}
